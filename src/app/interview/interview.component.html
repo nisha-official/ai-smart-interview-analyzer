@@ -1,0 +1,14 @@
+<div class="interview-container">
+
+  <h1>Interview Session</h1>
+
+  <div class="question-box">
+    <h3>Q{{ index + 1 }}: {{ currentQuestion }}</h3>
+  </div>
+
+  <div class="btn-group">
+    <button (click)="nextQuestion()">Next Question</button>
+    <button (click)="endInterview()">End Interview</button>
+  </div>
+
+</div>

@@ -1,0 +1,45 @@
+.dashboard {
+  text-align: center;
+  font-family: Arial;
+  min-height: 100vh;
+  padding-top: 60px;
+
+  /* 🔵 Full Blue Background */
+  background: linear-gradient(to bottom right, #0d47a1, #1976d2, #64b5f6);
+}
+
+/* Title */
+h1 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* Welcome text */
+h3 {
+  color: #e3f2fd;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+button {
+  display: block;
+  margin: 15px auto;
+  padding: 12px 20px;
+  width: 220px;
+
+  background: white;
+  color: #1976d2;
+
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+  background: #bbdefb;
+  transform: scale(1.05);
+}

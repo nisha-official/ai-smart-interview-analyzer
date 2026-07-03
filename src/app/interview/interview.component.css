@@ -1,0 +1,39 @@
+.interview-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.question-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px 40px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  text-align: center;
+  width: 60%;
+}
+
+.btn-group button {
+  margin: 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  background: #00aaff;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-group button:hover {
+  background: #0077cc;
+}
