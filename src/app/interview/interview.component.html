@@ -3,12 +3,31 @@
   <h1>Interview Session</h1>
 
   <div class="question-box">
-    <h3>Q{{ index + 1 }}: {{ currentQuestion }}</h3>
+
+    <p class="question-count">
+      Question {{ index + 1 }} of {{ questions.length }}
+    </p>
+
+    <h3>{{ currentQuestion }}</h3>
+
+    <textarea
+      rows="6"
+      placeholder="Type your answer here..."
+      [(ngModel)]="answer">
+    </textarea>
+
   </div>
 
   <div class="btn-group">
-    <button (click)="nextQuestion()">Next Question</button>
-    <button (click)="endInterview()">End Interview</button>
+
+    <button class="next-btn" (click)="nextQuestion()">
+      Next Question
+    </button>
+
+    <button class="end-btn" (click)="endInterview()">
+      End Interview
+    </button>
+
   </div>
 
 </div>

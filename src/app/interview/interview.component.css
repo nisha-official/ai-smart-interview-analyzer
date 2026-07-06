@@ -11,29 +11,77 @@
 
 h1 {
   margin-bottom: 30px;
+  font-size: 40px;
 }
 
 .question-box {
-  background: rgba(255, 255, 255, 0.15);
-  padding: 20px 40px;
-  border-radius: 12px;
-  margin-bottom: 30px;
+  background: white;
+  color: #333;
+  padding: 30px;
+  border-radius: 15px;
+  width: 70%;
+  max-width: 800px;
   text-align: center;
-  width: 60%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  margin-bottom: 30px;
 }
 
-.btn-group button {
-  margin: 10px;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
+.question-count {
+  color: #007bff;
   font-size: 16px;
-  background: #00aaff;
-  color: white;
-  transition: 0.3s;
+  font-weight: bold;
+  margin-bottom: 10px;
 }
 
-.btn-group button:hover {
-  background: #0077cc;
+.question-box h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 90%;
+  height: 130px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  resize: none;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #007bff;
+}
+
+.btn-group {
+  display: flex;
+  gap: 20px;
+}
+
+.next-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.next-btn:hover {
+  background: #0056b3;
+}
+
+.end-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.end-btn:hover {
+  background: #b02a37;
 }

@@ -2,22 +2,56 @@
 
   <div class="profile-card">
 
-    <div class="profile-image">
+    <div class="profile-avatar">
       👤
     </div>
 
     <h2>User Profile</h2>
 
-    <p><strong>Name :</strong> Naveen Nisha</p>
+    <div class="profile-details">
 
-    <p><strong>Email :</strong> naveen@example.com</p>
+      <p>
+        <strong>Name :</strong>
+        <span>{{ user.name }}</span>
+      </p>
 
-    <p><strong>Role :</strong> Student</p>
+      <p>
+        <strong>Email :</strong>
+        <span>{{ user.email }}</span>
+      </p>
 
-    <p><strong>Interview Status :</strong> Completed</p>
+      <p>
+        <strong>Role :</strong>
+        <span>Student</span>
+      </p>
 
-    <button (click)="goDashboard()">Dashboard</button>
-    <button class="logout-btn" (click)="logout()">Logout</button>
+      <p>
+        <strong>Interview Status :</strong>
+        <span class="status completed">
+          Completed ✅
+        </span>
+      </p>
+
+      <p>
+        <strong>Latest Score :</strong>
+        <span class="score">
+          {{ score }}/100
+        </span>
+      </p>
+
+    </div>
+
+    <div class="button-group">
+
+      <button class="dashboard-btn" (click)="goDashboard()">
+        Dashboard
+      </button>
+
+      <button class="logout-btn" (click)="logout()">
+        Logout
+      </button>
+
+    </div>
 
   </div>
 

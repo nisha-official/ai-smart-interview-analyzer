@@ -1,45 +1,64 @@
 .dashboard {
-  text-align: center;
-  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   min-height: 100vh;
-  padding-top: 60px;
-
-  /* 🔵 Full Blue Background */
+  font-family: Arial, sans-serif;
   background: linear-gradient(to bottom right, #0d47a1, #1976d2, #64b5f6);
 }
 
-/* Title */
-h1 {
-  color: white;
-  margin-bottom: 10px;
+.dashboard-card {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
 }
 
-/* Welcome text */
-h3 {
-  color: #e3f2fd;
+.dashboard-card h1 {
+  color: #0d47a1;
+  margin-bottom: 15px;
+  font-size: 34px;
+}
+
+.dashboard-card h3 {
+  color: #666;
   margin-bottom: 30px;
+  font-size: 20px;
+  font-weight: normal;
 }
 
-/* Buttons */
 button {
   display: block;
-  margin: 15px auto;
-  padding: 12px 20px;
-  width: 220px;
-
-  background: white;
-  color: #1976d2;
-
+  width: 100%;
+  padding: 14px;
+  margin: 15px 0;
   border: none;
   border-radius: 10px;
-  font-size: 16px;
+  font-size: 17px;
   cursor: pointer;
-
-  transition: 0.2s;
+  color: white;
+  transition: 0.3s;
 }
 
-/* Hover effect */
+.start-btn {
+  background: #28a745;
+}
+
+.result-btn {
+  background: #007bff;
+}
+
+.profile-btn {
+  background: #6f42c1;
+}
+
+.logout-btn {
+  background: #dc3545;
+}
+
 button:hover {
-  background: #bbdefb;
-  transform: scale(1.05);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }

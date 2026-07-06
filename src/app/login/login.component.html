@@ -3,8 +3,19 @@
     <h1>AI Smart Interview Analyzer</h1>
     <p>Login to Continue</p>
 
-    <input type="email" placeholder="Enter Email">
-    <input type="password" placeholder="Enter Password">
+    <input
+      type="email"
+      placeholder="Enter Email"
+      [(ngModel)]="email">
+
+    <input
+      type="password"
+      placeholder="Enter Password"
+      [(ngModel)]="password">
+
+    <p class="error" *ngIf="errorMessage">
+      {{ errorMessage }}
+    </p>
 
     <button (click)="login()">Login</button>
 

@@ -1,21 +1,81 @@
 <div class="result-container">
 
-  <h1>Interview Result</h1>
-
   <div class="result-card">
 
-    <h2>Congratulations!</h2>
+    <div class="result-icon">
+      🎉
+    </div>
 
-    <p><strong>Total Questions :</strong> 4</p>
+    <h1>Interview Result</h1>
 
-    <p><strong>Answered :</strong> 4</p>
+    <h2 *ngIf="score >= 50" class="success-message">
+      🎉 Congratulations! You Passed
+    </h2>
 
-    <p><strong>Score :</strong> 80 / 100</p>
+    <h2 *ngIf="score < 50" class="fail-message">
+      💪 Better Luck Next Time!
+    </h2>
 
-    <p class="status">Status : PASSED ✅</p>
+    <div class="score-section">
+      <h3>Your Score</h3>
+      <div class="score-value">
+        {{ score }} / 100
+      </div>
+    </div>
 
-    <button (click)="goDashboard()">Back to Dashboard</button>
-    <button (click)="goProfile()">View Profile</button>
+    <div class="progress-container">
+      <div
+        class="progress-bar"
+        [style.width.%]="score">
+      </div>
+    </div>
+
+    <div class="result-details">
+
+      <p>
+        <strong>Total Questions :</strong>
+        <span>{{ 5 }}</span>
+      </p>
+
+      <p>
+        <strong>Answered :</strong>
+        <span>{{ answered }}</span>
+      </p>
+
+      <p>
+        <strong>Status :</strong>
+
+        <span
+          class="status-badge pass"
+          *ngIf="score >= 50">
+          PASSED ✅
+        </span>
+
+        <span
+          class="status-badge fail"
+          *ngIf="score < 50">
+          FAILED ❌
+        </span>
+
+      </p>
+
+    </div>
+
+    <div class="button-group">
+
+      <button
+        class="dashboard-btn"
+        (click)="goDashboard()">
+        Back to Dashboard
+      </button>
+
+      <button
+        class="profile-btn"
+        (click)="goProfile()">
+        View Profile
+      </button>
+
+    </div>
 
   </div>
 

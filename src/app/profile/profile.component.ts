@@ -8,14 +8,26 @@ import { Router } from '@angular/router';
 })
 export class ProfileComponent {
 
-  constructor(private router: Router){}
+  user: any = {};
+  score: number = 0;
 
-  goDashboard(){
+  constructor(private router: Router) {
+
+    this.user = JSON.parse(localStorage.getItem('loggedInUser') || '{}');
+    this.score = Number(localStorage.getItem('score')) || 0;
+
+  }
+
+  goDashboard() {
     this.router.navigate(['/dashboard']);
   }
 
-  logout(){
+  logout() {
+
+    localStorage.removeItem('loggedInUser');
+
     this.router.navigate(['/']);
+
   }
 
 }

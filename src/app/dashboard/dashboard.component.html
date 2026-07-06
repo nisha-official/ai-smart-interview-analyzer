@@ -1,14 +1,27 @@
 <div class="dashboard">
 
-  <h1>AI Smart Interview Analyzer</h1>
-  <h3>Welcome!</h3>
+  <div class="dashboard-card">
 
-  <button (click)="startInterview()">Start Interview</button>
+    <h1>AI Smart Interview Analyzer</h1>
 
-  <button (click)="viewResults()">View Results</button>
+    <h3>Welcome, Ready for Your Interview?</h3>
 
-  <button (click)="openProfile()">Profile</button>
+    <button class="start-btn" (click)="startInterview()">
+      🎤 Start Interview
+    </button>
 
-  <button (click)="logout()">Logout</button>
+    <button class="result-btn" (click)="viewResults()">
+      📊 View Results
+    </button>
+
+    <button class="profile-btn" (click)="openProfile()">
+      👤 Profile
+    </button>
+
+    <button class="logout-btn" (click)="logout()">
+      🚪 Logout
+    </button>
+
+  </div>
 
 </div>

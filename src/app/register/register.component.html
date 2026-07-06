@@ -3,13 +3,25 @@
     <h1>Create Account</h1>
     <p>Register to Continue</p>
 
-    <input type="text" placeholder="Enter Name" [(ngModel)]="name">
+    <input
+      type="text"
+      placeholder="Enter Name"
+      [(ngModel)]="name">
 
-    <input type="email" placeholder="Enter Email" [(ngModel)]="email">
+    <input
+      type="email"
+      placeholder="Enter Email"
+      [(ngModel)]="email">
 
-    <input type="password" placeholder="Create Password" [(ngModel)]="password">
+    <input
+      type="password"
+      placeholder="Create Password"
+      [(ngModel)]="password">
 
-    <input type="password" placeholder="Confirm Password">
+    <input
+      type="password"
+      placeholder="Confirm Password"
+      [(ngModel)]="confirmPassword">
 
     <button (click)="register()">Register</button>
 

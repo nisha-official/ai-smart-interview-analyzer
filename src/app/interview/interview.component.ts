@@ -8,13 +8,25 @@ import { Router } from '@angular/router';
 })
 export class InterviewComponent {
 
-  constructor(private router: Router) {}
+  answer: string = '';
+  score: number = 0;
+  answered: number = 0;
+
+  constructor(private router: Router) {
+
+    this.score = 0;
+    this.answered = 0;
+
+    localStorage.removeItem('score');
+    localStorage.removeItem('answered');
+  }
 
   questions: string[] = [
     "Tell me about yourself?",
     "What are your strengths?",
     "Why should we hire you?",
-    "What is your weakness?"
+    "What is your weakness?",
+    "Where do you see yourself in 5 years?"
   ];
 
   index = 0;
@@ -24,14 +36,43 @@ export class InterviewComponent {
   }
 
   nextQuestion() {
+
+    // ❌ Empty answer not allowed
+    if (this.answer.trim() === '') {
+      alert('Please enter your answer before going to the next question.');
+      return;
+    }
+
+    // ✅ Count answered question
+    this.answered++;
+
+    // ✅ Score logic
+    if (this.answer.trim().length >= 30) {
+      this.score += 20;
+    } else if (this.answer.trim().length >= 15) {
+      this.score += 15;
+    } else {
+      this.score += 10;
+    }
+
+    localStorage.setItem('answered', this.answered.toString());
+    localStorage.setItem('score', this.score.toString());
+
+    this.answer = '';
+
     if (this.index < this.questions.length - 1) {
       this.index++;
     } else {
-      alert("No more questions");
+      alert('All questions completed. Click "End Interview".');
     }
   }
 
- endInterview() {
-  this.router.navigate(['/result']);
+  endInterview() {
+
+    localStorage.setItem('answered', this.answered.toString());
+    localStorage.setItem('score', this.score.toString());
+
+    this.router.navigate(['/result']);
   }
+
 }
